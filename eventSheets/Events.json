@@ -1,0 +1,27 @@
+{
+	"name": "Events",
+	"events": [
+		{
+			"eventType": "block",
+			"conditions": [
+				{
+					"id": "on-collision-with-another-object",
+					"objectClass": "Coin",
+					"sid": 635000270899739,
+					"parameters": {
+						"object": "Player"
+					}
+				}
+			],
+			"actions": [
+				{
+					"id": "destroy",
+					"objectClass": "Coin",
+					"sid": 664442397805105
+				}
+			],
+			"sid": 543165413321657
+		}
+	],
+	"sid": 589445149829266
+}
